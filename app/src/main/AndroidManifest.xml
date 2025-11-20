@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.healthconnectapp">
+
+
+    <!-- If you need to declare health permissions in the manifest, you can add them here.
+    Health Connect examples often add uses-permission tags for specific health permissions,
+    but the runtime permission flow is managed via the SDK. -->
+
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.HealthConnectApp"
+        android:supportsRtl="true">
+
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+    </application>
+
+
+</manifest>
